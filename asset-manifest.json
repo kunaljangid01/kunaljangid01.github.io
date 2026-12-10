@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.42c33cc6.css",
-    "main.js": "/static/js/main.55cafff2.js",
+    "main.css": "/static/css/main.61ff86ed.css",
+    "main.js": "/static/js/main.e5f4675b.js",
     "static/media/ReLiSAM.png": "/static/media/ReLiSAM.335708c23675baec4eba.png",
     "static/media/3D_BBDA.png": "/static/media/3D_BBDA.591ca56412d8aefbf400.png",
     "static/media/strasbourg-evening.jpg": "/static/media/strasbourg-evening.3d4513696453c6588520.jpg",
@@ -20,11 +20,11 @@
     "static/media/miccai-strasbourg-thumb.jpg": "/static/media/miccai-strasbourg-thumb.1035639b6718693beb92.jpg",
     "static/media/poster-presentation-thumb.jpg": "/static/media/poster-presentation-thumb.7e77e660cd1b4339481c.jpg",
     "index.html": "/index.html",
-    "main.42c33cc6.css.map": "/static/css/main.42c33cc6.css.map",
-    "main.55cafff2.js.map": "/static/js/main.55cafff2.js.map"
+    "main.61ff86ed.css.map": "/static/css/main.61ff86ed.css.map",
+    "main.e5f4675b.js.map": "/static/js/main.e5f4675b.js.map"
   },
   "entrypoints": [
-    "static/css/main.42c33cc6.css",
-    "static/js/main.55cafff2.js"
+    "static/css/main.61ff86ed.css",
+    "static/js/main.e5f4675b.js"
   ]
 }
